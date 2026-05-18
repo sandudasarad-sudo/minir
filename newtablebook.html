@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <title>Restaurant Table Booking</title>
+</head>
+<body class="table-body">
+    <nav class="navbar">
+        <a href="home.html" class="logo">Mini Resto</a>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="newmenu.html">Menu</a>
+            <a href="newtablebook.html">Book a Table</a>
+        </div>
+    </nav>
+    <div id="toast" class="toast">Table Booked successfully!</div>
+    <script>
+        function tablebooking() {
+            const z = document.getElementById("table123").value;
+            let el = null;
+            if (z == "1") el = document.getElementById("2_1");
+            if (z == "2") el = document.getElementById("2_2");
+            if (z == "3") el = document.getElementById("2_3");
+            if (z == "4") el = document.getElementById("3_1");
+            if (z == "5") el = document.getElementById("3_2");
+            if (z == "6") el = document.getElementById("3_3");
+            if (z == "7") el = document.getElementById("4_1");
+            if (z == "8") el = document.getElementById("4_2");
+            if (z == "9") el = document.getElementById("4_3");
+            
+            if (el) {
+                el.textContent = "Booked";
+                el.classList.add("booked");
+                // Show toast
+                const toast = document.getElementById("toast");
+                toast.classList.add("show");
+                setTimeout(() => { toast.classList.remove("show"); }, 3000);
+            }
+        }
+    </script>
+    <div>
+        <h2 class="ta">couples table</h2>
+        <div class="tablebook">
+
+            <div class="mem2">
+                <h3> table1</h3>
+                <p id="2_1">available</p>
+            </div>
+            <div class="mem2">
+                <h3> table2</h3>
+                <p id="2_2">available</p>
+            </div>
+            <div class="mem2">
+                <h3> table3</h3>
+                <p id="2_3">available</p>
+            </div>
+        </div>
+        <h2 class="ta">triple chair table</h2>
+        <div class="tablebook">
+
+            <div class="mem3">
+                <h3> table4</h3>
+                <p id="3_1">available</p>
+            </div>
+            <div class="mem3">
+                <h3> table5</h3>
+                <p id="3_2">available</p>
+            </div>
+            <div class="mem3">
+                <h3> table6</h3>
+                <p id="3_3">available</p>
+            </div>
+        </div>
+        <h2 class="ta">family tables</h2>
+        <div class="tablebook">
+            <div class="mem4">
+                <h3> table7</h3>
+                <p id="4_1">available</p>
+            </div>
+            <div class="mem4">
+                <h3> table8</h3>
+                <p id="4_2">available</p>
+            </div>
+            <div class="mem4">
+                <h3> table9</h3>
+                <p id="4_3">available</p>
+            </div>
+        </div>
+    </div>
+
+    <h2 style="font-size: 29px;color:rgb(255, 252, 252);">Book Tables Here</h2>
+    
+    <div class="booking-controls">
+        <input type="text" id="table123" placeholder="Enter table no (1-9)">
+        <input type="button" value="Submit" class="button" onclick="tablebooking()">
+    </div>
+
+</body>
+</html>

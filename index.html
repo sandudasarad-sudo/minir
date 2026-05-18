@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Restaurant Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="home-body">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="home.html" class="logo">Mini Resto</a>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="newmenu.html">Menu</a>
+            <a href="newtablebook.html">Book a Table</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="hero">
+        <h1 class="main-title">Mini Restaurant</h1>
+        <p class="subtitle">Experience the finest dining & easy table bookings</p>
+        <div class="ram">
+            <button class="button" onclick="loki()">View Menu</button>
+            <button class="button" onclick="tillu()">Book Table</button>
+        </div>
+    </div>
+
+    <script>
+        function loki() { window.location.href = "newmenu.html"; }
+        function tillu() { window.location.href = "newtablebook.html"; }
+    </script>
+</body>
+
+</html>
